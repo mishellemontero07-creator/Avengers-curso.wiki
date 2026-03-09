@@ -2,3 +2,5 @@
 1. clonar proyector
 2. instalar las dependencias
 3. ejecutar 
+
+# para amyor info contactarme e escribirme aqui
